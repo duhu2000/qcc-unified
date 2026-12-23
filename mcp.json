@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "qcc-unified": {
+      "url": "https://agent.qcc.com/mcp/unified/stream"
+    }
+  }
+}

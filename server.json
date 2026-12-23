@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.qcc.agent/qcc-unified",
+  "title": "企查查 Qichacha",
+  "description": "Chinese company intelligence via OAuth: company profiles, risk, IP, operations and historical data.",
+  "version": "1.0.0",
+  "websiteUrl": "https://agent.qcc.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agent.qcc.com/mcp/unified/stream"
+    }
+  ]
+}
